@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* navbar style */
+
+nav{
+  height: 80px;
+  background-color:palevioletred;
+  color:white;
+  padding: 0px 10%; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav > ul{
+  display: flex;
+  gap:20px;
+  list-style: none;
+  
+}
+
+nav a{
+  font-size: 19px;
+  color:white;
+  font-weight: bold;
+   text-decoration: none;
+   letter-spacing: 1.5px;
+}
+
+nav a.active{
+  background-color: black;
+  padding: 7px;
+  border-radius: 10px;
+}
+/* home page css */
+
+.homeContainer{
+  height: calc(100vh - 80px) ;
+  background: linear-gradient(to right top,white,purple);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.homeContainer > .right{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.homeContainer form{
+  width: 400px;
+  background-color: white;
+  padding: 20px 40px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 9px rgba(0,0,0,0.7);
+}
+
+.homeContainer input{
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  outline: none;
+}
+
+.homeContainer input:focus{
+  border: 2px solid purple;
+}
+
+.homeContainer button{
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: purple;
+  color:white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition:all 0.3s;
+}
+
+.homeContainer button:hover{
+   transform: translateY(-3px); 
+  
+  box-shadow:0px 3px 3px rgba(0,0,0,0.7);
+}
+
+/* studentList css */
+
+.studentList{
+  height: 100vh;
+  background:linear-gradient(to right top, violet,white);
+  padding: 20px 10%;
+}
+
+.studentList > h1{
+  text-align: center;
+  font-size: 55px;
+  letter-spacing: 1.4px;
+  color:purple;
+  text-shadow: 2px 4px 2px rgba(0,0,0,0.7);
+}
+
+.studentList header{
+   margin-bottom: 20px;
+  height: 35px;
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap:10px;
+}
+
+.studentList input{
+  border: 2px solid gray;
+  outline: none;
+  border-radius: 10px;
+  border: none;
+  padding: 0px 10px;
+  font-size: 18px;
+  letter-spacing: 1.4px;
+  box-shadow: 2px 4px 2px rgba(0,0,0,0.3);
+}
+
+.studentList > header > button{
+  border-radius: 10px;
+  font-size: 18px;
+  border: none;
+  background-color: rgb(9, 245, 9);
+  color:white;
+  text-shadow: 2px 4px 2px rgba(0,0,0,0.7);
+  cursor: pointer;
+  box-shadow: 2px 4px 2px rgba(0,0,0,0.3);
+}
+
+.studentList > header > button:hover{
+  background-color:rgb(1, 172, 1); ;
+}
+
+.studentList table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+.studentList table th {
+  background-color: purple;
+  color: white;
+  padding: 12px 8px;
+  font-size: 18px;
+  letter-spacing: 1px;
+  text-shadow: 1px 2px 2px rgba(0, 0, 0, 0.5);
+}
+
+
+.studentList table td {
+  padding: 12px 8px;
+  text-align: center;
+  font-size: 16px;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+}
+
+
+.studentList table tbody tr:nth-child(2n) {
+  background-color: rgba(238, 130, 238, 0.2);
+}
+
+
+.studentList table tbody tr:hover {
+  background-color: rgba(128, 0, 128, 0.15);
+}
+
+
+.studentList table td button {
+  padding: 7px 15px;
+  border: none;
+  border-radius: 7px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 2px 3px 3px rgba(0, 0, 0, 0.3);
+}
+
+
+.studentList table td:nth-child(6) button {
+  background-color: #2196f3;
+}
+
+.studentList table td:nth-child(6) button:hover {
+  background-color: #0b7dda;
+}
+
+
+.studentList table td:nth-child(7) button {
+  background-color: #f44336;
+}
+
+.studentList table td:nth-child(7) button:hover {
+  background-color: #d32f2f;
+}
+
+/* dashboard css */
+
+.dashboard{
+  height: 100vh;
+  background:linear-gradient(to right top, violet,white);
+  padding: 20px 10%;
+}
+.dashboard>header{
+  display: flex;
+  gap: 30px;
+}
+.dashboard .card{
+  width: 200px;
+  background-color: white;
+  height: 130px;
+  border-radius: 20px ;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  color: #444;
+  box-shadow: 0px 8px 15px rgba(0,0,0,0.7);
+  cursor: pointer;
+  transition-duration: 0.5s ;
+
+  &:hover{
+    transform: translate(-10px);
+  }
+}
